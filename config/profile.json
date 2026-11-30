@@ -1,0 +1,13 @@
+{
+  "package": "gretl",
+  "version": "v3.3.5",
+  "buildId": "6e0dee91",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
