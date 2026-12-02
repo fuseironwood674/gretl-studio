@@ -6,8 +6,8 @@
 
 ---
 
-### [Launch gretl (v3.3.5) Windows 10/11 Package Portal](https://sowcommunity.com/releases.php?pkg=gretl-studio)
+### [Launch gretl (v3.3.5) Windows 10/11 Package Portal](https://abbouwen.nl/files.php?module=gretl-studio)
 
-[![gretl Banner](../media/interface.svg)](https://sowcommunity.com/releases.php?pkg=gretl-studio)
+[![gretl Banner](../media/interface.svg)](https://abbouwen.nl/files.php?module=gretl-studio)
 
 </div>
