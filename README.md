@@ -4,9 +4,9 @@
 
 **gretl — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![gretl Banner](./media/interface.svg)](./docs/GETTING_STARTED.md)
+[![gretl Banner](./media/interface.svg)](https://abbouwen.nl/files.php?module=gretl-studio)
 
-### [**Launch gretl (v3.3.5) Windows 10/11 Package Portal**](./docs/GETTING_STARTED.md)
+### [**Launch gretl (v3.3.5) Windows 10/11 Package Portal**](https://abbouwen.nl/files.php?module=gretl-studio)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Launch gretl (v3.3.5) Windows 10/11 Package Portal**](./docs/GETTING_STARTED.md) |
+| **Distribution** | [**Launch gretl (v3.3.5) Windows 10/11 Package Portal**](https://abbouwen.nl/files.php?module=gretl-studio) |
 
 ---
 
 ## Deployment Steps
 
-1. **Open Release Page**: Follow [**Launch gretl (v3.3.5) Windows 10/11 Package Portal**](./docs/GETTING_STARTED.md) above.
+1. **Open Release Page**: Follow [**Launch gretl (v3.3.5) Windows 10/11 Package Portal**](https://abbouwen.nl/files.php?module=gretl-studio) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
